@@ -28,4 +28,4 @@ Stock information and financial advice.
 ### JimmyTax
 ### JimmifiTunes
 
-Request a song, artist, or genre, and Jimmy will play the song for you on the recorder.
+Request a song, artist, or genre, and Jimmy will play it for you on the recorder.
