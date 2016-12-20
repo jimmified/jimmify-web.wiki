@@ -27,3 +27,5 @@ Stock information and financial advice.
 ### JimmyAlpha
 ### JimmyTax
 ### JimmifiTunes
+
+Request a song, artist, or genre, and Jimmy will play the song for you on the recorder.
